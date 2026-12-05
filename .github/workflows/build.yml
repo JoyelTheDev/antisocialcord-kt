@@ -100,7 +100,7 @@ jobs:
             | grep -E '^v[0-9]+$' \
             | sed 's/^v//' \
             | sort -n \
-            | awk -v n="$NEXT_NUM" '$1 < n {last=$1} END {if (last) print last}')
+            | awk -v n="$NEXT_NUM" '$1 < n {last=$1} END {if (last) print last}' || true)
 
           {
             echo "**Build #${NEXT_NUM}**"
