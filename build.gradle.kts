@@ -6,7 +6,7 @@ plugins {
     `maven-publish`
 }
 
-group = "com.github.Nightdavisao"
+group = "com.github.JoyelTheDev"
 version = "0.1"
 
 dependencies {
@@ -30,7 +30,7 @@ publishing {
     publications {
         create<MavenPublication>("maven") {
             from(components["java"])
-            artifactId = "antisocialcord"
+            artifactId = "antisocialcord-kt"
         }
     }
 }
